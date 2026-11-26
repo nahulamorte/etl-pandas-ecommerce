@@ -1,0 +1,16 @@
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# Bytecode de Python
+__pycache__/
+*.pyc
+
+# IDEs
+.idea/
+.vscode/
+
+# Datos (en producción no se suben datos crudos pesados a git)
+data/processed/*.parquet
+data/processed/*.csv

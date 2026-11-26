@@ -1,0 +1,201 @@
+order_id,order_date,customer_id,customer_country,product_name,category,unit_price,quantity,payment_method,discount_percent
+ORD-1001,2026-05-05 12:49:45,CUST-121,ARGENTINA,Mouse Inalámbrico,Periféricos,32.0,5,,0.1
+ORD-1002,2026-01-23 20:58:41,CUST-104,Chile,Webcam HD 1080p,Video,65.0,1,Debit Card,0.2
+ORD-1003,2026-02-07 08:26:50,CUST-136,Chile,Laptop Pro 15,Electrónica,1250.0,3,Crypto,0.1
+ORD-1004,2026-03-25 22:12:20,CUST-114,Chile,Mouse Inalámbrico,Periféricos,32.0,2,Crypto,0.15
+ORD-1005,2026-06-03 15:45:55,CUST-139,México,Silla Ergonómica,Mobiliario,320.0,4,Mercado Pago,0.2
+ORD-1006,2026-02-11 14:10:50,CUST-117,México,Teclado Mecánico RGB,Periféricos,85.5,4,,0.2
+ORD-1007,2026-02-10 21:32:32,CUST-118,argentina,Teclado Mecánico RGB,Periféricos,85.5,6,Crypto,0.1
+ORD-1008,2026-01-28 07:03:38,CUST-116,argentina,Silla Ergonómica,Mobiliario,320.0,5,Crypto,0.15
+ORD-1009,2026-03-18 21:35:06,CUST-134,México,Soporte para Laptop,Accesorios,28.0,1,PayPal,0.1
+ORD-1010,2026-01-16 13:55:06,CUST-110,,Laptop Pro 15,Electrónica,1250.0,6,,0.1
+ORD-1011,2026-04-19 18:58:36,CUST-125,españa,Teclado Mecánico RGB,Periféricos,85.5,6,PayPal,0.2
+ORD-1012,2026-02-02 12:59:15,CUST-120,,Silla Ergonómica,Mobiliario,320.0,3,Mercado Pago,0.0
+ORD-1013,2026-05-15 14:44:34,CUST-111,españa,"Monitor 4K 27""",Electrónica,450.0,4,Crypto,0.2
+ORD-1014,2026-02-09 18:00:59,CUST-103,españa,Laptop Pro 15,Electrónica,1250.0,3,Debit Card,0.1
+ORD-1015,14/01/2026 21:40,CUST-135,España,Mouse Inalámbrico,Periféricos,32.0,6,Credit Card,0.15
+ORD-1016,2026-05-11 12:13:29,CUST-120, Argentina ,"Monitor 4K 27""",Electrónica,450.0,3,PayPal,0.2
+ORD-1017,2026-04-10 05:21:17,CUST-101,méxico,Webcam HD 1080p,Video,65.0,4,,0.05
+ORD-1018,2026-02-27 08:30:44,CUST-116,españa,Teclado Mecánico RGB,Periféricos,85.5,5,,0.2
+ORD-1019,2026-04-07 20:06:37,CUST-140,Colombia,Parlante Bluetooth,Audio,75.0,3,Credit Card,0.15
+ORD-1020,2026-06-10 15:30:52,CUST-113,España,Laptop Pro 15,Electrónica,1250.0,3,PayPal,0.2
+ORD-1021,2026-03-20 10:36:01,CUST-113,argentina,"Monitor 4K 27""",Electrónica,450.0,5,Crypto,0.0
+ORD-1022,2026-03-17 21:21:30,CUST-140,México,Mouse Inalámbrico,Periféricos,32.0,5,PayPal,0.05
+ORD-1023,2026-02-13 16:07:40,CUST-107,Chile,Parlante Bluetooth,Audio,75.0,5,Mercado Pago,0.1
+ORD-1024,2026-04-19 19:04:31,CUST-125,México,Laptop Pro 15,Electrónica,1250.0,3,Credit Card,0.0
+ORD-1025,2026-06-01 09:43:03,CUST-117,Colombia,,,,4,PayPal,0.0
+ORD-1026,2026-01-10 04:19:49,CUST-132,España,Auriculares Noise-Cancelling,Audio,199.99,3,Crypto,0.0
+ORD-1027,2026-02-03 08:44:54,CUST-113,argentina,Auriculares Noise-Cancelling,Audio,199.99,2,Mercado Pago,0.05
+ORD-1028,2026-06-08 12:33:10,CUST-113,argentina,Laptop Pro 15,Electrónica,1250.0,1,Credit Card,0.1
+ORD-1029,2026-03-29 19:21:00,CUST-106,argentina,Webcam HD 1080p,Video,65.0,1,Crypto,0.0
+ORD-1030,29/01/2026 13:39,CUST-119,Chile,Webcam HD 1080p,Video,65.0,,Crypto,0.0
+ORD-1031,2026-02-08 17:03:59,CUST-117, Argentina ,Teclado Mecánico RGB,Periféricos,85.5,5,Credit Card,0.0
+ORD-1032,2026-01-06 02:32:37,CUST-115,ARGENTINA,"Monitor 4K 27""",Electrónica,450.0,1,Crypto,0.15
+ORD-1033,2026-03-30 15:42:37,CUST-118,méxico,Soporte para Laptop,Accesorios,28.0,5,Mercado Pago,0.05
+ORD-1034,2026-03-12 09:38:41,CUST-120,españa,Soporte para Laptop,Accesorios,28.0,3,PayPal,0.15
+ORD-1035,2026-04-26 10:11:49,CUST-121,méxico,Webcam HD 1080p,Video,65.0,1,Crypto,0.15
+ORD-1036,2026-02-04 07:45:48,CUST-130,argentina,Mouse Inalámbrico,Periféricos,32.0,4,PayPal,0.05
+ORD-1037,2026-05-22 23:48:31,CUST-112, Argentina ,Laptop Pro 15,Electrónica,1250.0,1,,0.0
+ORD-1038,2026-02-18 13:10:21,CUST-102,españa,Parlante Bluetooth,Audio,75.0,5,Crypto,0.0
+ORD-1039,2026-01-08 06:16:47,CUST-136,méxico,Teclado Mecánico RGB,Periféricos,85.5,2,Credit Card,0.05
+ORD-1040,2026-02-05 21:09:29,CUST-123,Colombia,Soporte para Laptop,Accesorios,28.0,-1,Crypto,0.15
+ORD-1041,2026-05-06 08:47:09,CUST-124,España,Parlante Bluetooth,Audio,75.0,2,PayPal,0.0
+ORD-1042,2026-02-08 19:58:31,CUST-102,Colombia,Soporte para Laptop,Accesorios,28.0,5,Credit Card,0.15
+ORD-1043,2026-06-24 03:37:29,CUST-105,España,Parlante Bluetooth,Audio,75.0,1,Mercado Pago,0.1
+ORD-1044,2026-06-11 09:01:54,CUST-105,España,Webcam HD 1080p,Video,65.0,6,Credit Card,0.1
+ORD-1045,22/05/2026 23:26,CUST-139,México,Laptop Pro 15,Electrónica,1250.0,4,PayPal,0.0
+ORD-1046,2026-03-27 10:56:24,CUST-133, Argentina ,Laptop Pro 15,Electrónica,1250.0,1,Crypto,0.2
+ORD-1047,2026-04-12 03:25:03,CUST-112,,Auriculares Noise-Cancelling,Audio,199.99,6,PayPal,0.05
+ORD-1048,2026-01-27 00:18:29,CUST-122,Chile,"Monitor 4K 27""",Electrónica,450.0,6,PayPal,0.0
+ORD-1049,2026-02-14 02:36:56,CUST-109,méxico,Cable USB-C 2m,Accesorios,12.5,4,PayPal,0.05
+ORD-1050,2026-05-27 18:49:59,CUST-130,,,,,1,Credit Card,0.2
+ORD-1051,2026-05-14 04:12:17,CUST-136,ARGENTINA,Auriculares Noise-Cancelling,Audio,199.99,2,Credit Card,0.05
+ORD-1052,2026-06-17 23:51:18,CUST-102,españa,Webcam HD 1080p,Video,65.0,3,,0.0
+ORD-1053,2026-04-10 03:46:38,CUST-134,,Mouse Inalámbrico,Periféricos,32.0,2,Debit Card,0.15
+ORD-1054,2026-01-07 16:35:54,CUST-104,,Mouse Inalámbrico,Periféricos,32.0,5,Crypto,0.2
+ORD-1055,2026-06-17 18:26:08,CUST-118, Argentina ,Auriculares Noise-Cancelling,Audio,199.99,3,Mercado Pago,0.0
+ORD-1056,2026-03-03 19:06:40,CUST-108,ARGENTINA,Teclado Mecánico RGB,Periféricos,85.5,6,Debit Card,0.1
+ORD-1057,2026-06-13 07:56:54,CUST-130,méxico,Mouse Inalámbrico,Periféricos,32.0,5,Mercado Pago,0.05
+ORD-1058,2026-02-16 04:27:30,CUST-131, Argentina ,Mouse Inalámbrico,Periféricos,32.0,1,Debit Card,0.0
+ORD-1059,2026-02-19 19:55:20,CUST-124,méxico,"Monitor 4K 27""",Electrónica,450.0,6,Mercado Pago,0.05
+ORD-1060,16/05/2026 07:35,CUST-112,ARGENTINA,Parlante Bluetooth,Audio,75.0,,Mercado Pago,0.1
+ORD-1061,2026-05-01 06:13:35,CUST-134,Colombia,"Monitor 4K 27""",Electrónica,450.0,3,Debit Card,0.2
+ORD-1062,2026-05-10 05:14:57,CUST-135,,Webcam HD 1080p,Video,65.0,2,Credit Card,0.15
+ORD-1063,2026-04-18 10:28:21,CUST-138,argentina,Webcam HD 1080p,Video,65.0,6,Credit Card,0.1
+ORD-1064,2026-06-29 20:55:57,CUST-131,españa,Soporte para Laptop,Accesorios,28.0,6,,0.2
+ORD-1065,2026-03-12 20:57:06,CUST-112,argentina,Parlante Bluetooth,Audio,75.0,2,Debit Card,0.2
+ORD-1066,2026-01-23 07:39:26,CUST-124,ARGENTINA,Webcam HD 1080p,Video,65.0,1,Credit Card,0.15
+ORD-1067,2026-06-24 06:22:38,CUST-126,Chile,Webcam HD 1080p,Video,65.0,1,Crypto,0.2
+ORD-1068,2026-05-28 07:37:02,CUST-130,Colombia,Silla Ergonómica,Mobiliario,320.0,1,Debit Card,0.2
+ORD-1069,2026-01-11 20:49:02,CUST-130,México,Webcam HD 1080p,Video,65.0,4,Debit Card,0.15
+ORD-1070,2026-06-20 16:18:12,CUST-100,Colombia,Soporte para Laptop,Accesorios,28.0,3,Debit Card,0.0
+ORD-1071,2026-03-06 14:33:21,CUST-123,México,Silla Ergonómica,Mobiliario,320.0,2,Mercado Pago,0.05
+ORD-1072,2026-01-23 01:53:18,CUST-118,méxico,Silla Ergonómica,Mobiliario,320.0,6,PayPal,0.1
+ORD-1073,2026-05-29 13:46:02,CUST-135,España,"Monitor 4K 27""",Electrónica,450.0,2,Crypto,0.0
+ORD-1074,2026-06-24 12:46:32,CUST-103,españa,Auriculares Noise-Cancelling,Audio,199.99,4,,0.05
+ORD-1075,23/04/2026 06:00,CUST-106,Chile,,,,1,PayPal,0.2
+ORD-1076,2026-01-16 13:57:34,CUST-116,México,Silla Ergonómica,Mobiliario,320.0,6,PayPal,0.2
+ORD-1077,2026-01-18 20:24:53,CUST-111,argentina,Mouse Inalámbrico,Periféricos,32.0,5,Mercado Pago,0.2
+ORD-1078,2026-01-01 18:04:58,CUST-138,España,"Monitor 4K 27""",Electrónica,450.0,5,PayPal,0.2
+ORD-1079,2026-06-10 19:14:52,CUST-119,España,Auriculares Noise-Cancelling,Audio,199.99,1,PayPal,0.2
+ORD-1080,2026-02-02 11:09:37,CUST-100,Chile,Parlante Bluetooth,Audio,75.0,-1,Mercado Pago,0.05
+ORD-1081,2026-05-19 13:31:00,CUST-131,ARGENTINA,Webcam HD 1080p,Video,65.0,6,Credit Card,0.2
+ORD-1082,2026-01-13 22:59:42,CUST-130,españa,Laptop Pro 15,Electrónica,1250.0,6,,0.2
+ORD-1083,2026-06-29 17:32:55,CUST-123,Colombia,Auriculares Noise-Cancelling,Audio,199.99,6,Crypto,0.1
+ORD-1084,2026-05-21 01:39:06,CUST-135,Chile,Laptop Pro 15,Electrónica,1250.0,4,PayPal,0.15
+ORD-1085,2026-01-12 21:32:35,CUST-137,,Soporte para Laptop,Accesorios,28.0,3,Mercado Pago,0.05
+ORD-1086,2026-01-02 20:31:40,CUST-109,,Cable USB-C 2m,Accesorios,12.5,4,Debit Card,0.2
+ORD-1087,2026-03-03 15:14:17,CUST-124, Argentina ,"Monitor 4K 27""",Electrónica,450.0,6,Credit Card,0.05
+ORD-1088,2026-04-25 19:19:20,CUST-107,argentina,Mouse Inalámbrico,Periféricos,32.0,3,Debit Card,0.1
+ORD-1089,2026-02-28 14:06:03,CUST-111,Colombia,Webcam HD 1080p,Video,65.0,1,Crypto,0.2
+ORD-1090,03/05/2026 18:30,CUST-131,,Mouse Inalámbrico,Periféricos,32.0,,Mercado Pago,0.1
+ORD-1091,2026-02-02 20:34:03,CUST-139,Colombia,Auriculares Noise-Cancelling,Audio,199.99,2,,0.15
+ORD-1092,2026-06-01 13:29:22,CUST-134,ARGENTINA,Teclado Mecánico RGB,Periféricos,85.5,1,,0.0
+ORD-1093,2026-02-14 12:03:47,CUST-118,méxico,Cable USB-C 2m,Accesorios,12.5,3,Crypto,0.2
+ORD-1094,2026-01-21 21:49:06,CUST-119,ARGENTINA,Auriculares Noise-Cancelling,Audio,199.99,5,Debit Card,0.0
+ORD-1095,2026-04-23 04:20:55,CUST-110,españa,"Monitor 4K 27""",Electrónica,450.0,2,Credit Card,0.05
+ORD-1096,2026-03-04 09:02:56,CUST-103,,Teclado Mecánico RGB,Periféricos,85.5,5,Credit Card,0.1
+ORD-1097,2026-05-04 05:41:29,CUST-103,Chile,Auriculares Noise-Cancelling,Audio,199.99,3,Crypto,0.15
+ORD-1098,2026-01-21 15:22:23,CUST-123, Argentina ,Parlante Bluetooth,Audio,75.0,3,Crypto,0.15
+ORD-1099,2026-06-09 23:52:00,CUST-114,españa,Mouse Inalámbrico,Periféricos,32.0,2,,0.15
+ORD-1100,2026-04-07 14:54:18,CUST-125,españa,,,,5,PayPal,0.15
+ORD-1101,2026-01-18 16:13:09,CUST-137,españa,Teclado Mecánico RGB,Periféricos,85.5,6,Credit Card,0.2
+ORD-1102,2026-01-01 20:10:23,CUST-129,Colombia,Auriculares Noise-Cancelling,Audio,199.99,4,Credit Card,0.15
+ORD-1103,2026-06-24 17:32:12,CUST-105,España,Parlante Bluetooth,Audio,75.0,3,,0.05
+ORD-1104,2026-04-15 19:36:08,CUST-104,,Laptop Pro 15,Electrónica,1250.0,5,Debit Card,0.15
+ORD-1105,30/05/2026 05:39,CUST-131,españa,Webcam HD 1080p,Video,65.0,3,,0.0
+ORD-1106,2026-03-05 21:23:55,CUST-135,México,Webcam HD 1080p,Video,65.0,2,Crypto,0.1
+ORD-1107,2026-05-28 22:54:16,CUST-107,españa,Mouse Inalámbrico,Periféricos,32.0,2,Credit Card,0.15
+ORD-1108,2026-05-29 19:42:03,CUST-103,españa,Auriculares Noise-Cancelling,Audio,199.99,2,PayPal,0.2
+ORD-1109,2026-04-10 05:46:58,CUST-139,Chile,Auriculares Noise-Cancelling,Audio,199.99,2,Credit Card,0.1
+ORD-1110,2026-03-12 10:32:52,CUST-108,,Auriculares Noise-Cancelling,Audio,199.99,3,Debit Card,0.15
+ORD-1111,2026-06-27 14:53:42,CUST-120,Colombia,Mouse Inalámbrico,Periféricos,32.0,3,,0.05
+ORD-1112,2026-02-24 08:39:12,CUST-107,ARGENTINA,Webcam HD 1080p,Video,65.0,2,,0.05
+ORD-1113,2026-04-11 21:21:17,CUST-131, Argentina ,Teclado Mecánico RGB,Periféricos,85.5,1,Crypto,0.1
+ORD-1114,2026-03-11 17:12:47,CUST-139,ARGENTINA,"Monitor 4K 27""",Electrónica,450.0,4,Mercado Pago,0.2
+ORD-1115,2026-04-12 00:52:32,CUST-102,méxico,Auriculares Noise-Cancelling,Audio,199.99,2,Credit Card,0.0
+ORD-1116,2026-03-29 04:30:44,CUST-120,España,Soporte para Laptop,Accesorios,28.0,2,Mercado Pago,0.2
+ORD-1117,2026-04-16 04:55:58,CUST-111,,Cable USB-C 2m,Accesorios,12.5,4,Credit Card,0.0
+ORD-1118,2026-06-20 18:41:04,CUST-128,España,Parlante Bluetooth,Audio,75.0,1,Credit Card,0.05
+ORD-1119,2026-05-08 04:03:08,CUST-140, Argentina ,Webcam HD 1080p,Video,65.0,3,,0.1
+ORD-1120,19/04/2026 15:30,CUST-139,México,Silla Ergonómica,Mobiliario,320.0,,,0.2
+ORD-1121,2026-01-06 17:12:25,CUST-125,Chile,Auriculares Noise-Cancelling,Audio,199.99,6,Credit Card,0.0
+ORD-1122,2026-02-14 13:52:42,CUST-138,españa,Silla Ergonómica,Mobiliario,320.0,2,PayPal,0.0
+ORD-1123,2026-02-10 21:12:09,CUST-103,España,Webcam HD 1080p,Video,65.0,6,Crypto,0.05
+ORD-1124,2026-04-21 00:12:02,CUST-135,españa,"Monitor 4K 27""",Electrónica,450.0,5,Mercado Pago,0.05
+ORD-1125,2026-06-19 13:36:25,CUST-111,,,,,4,PayPal,0.15
+ORD-1126,2026-03-05 05:09:48,CUST-139,méxico,Auriculares Noise-Cancelling,Audio,199.99,2,PayPal,0.1
+ORD-1127,2026-06-01 14:17:50,CUST-105,ARGENTINA,Cable USB-C 2m,Accesorios,12.5,1,PayPal,0.15
+ORD-1128,2026-04-08 20:48:11,CUST-108,España,Parlante Bluetooth,Audio,75.0,3,,0.15
+ORD-1129,2026-06-12 17:59:44,CUST-104,argentina,Teclado Mecánico RGB,Periféricos,85.5,3,Crypto,0.05
+ORD-1130,2026-06-12 18:55:36,CUST-134,ARGENTINA,Auriculares Noise-Cancelling,Audio,199.99,3,Mercado Pago,0.2
+ORD-1131,2026-01-31 20:19:09,CUST-101,ARGENTINA,Silla Ergonómica,Mobiliario,320.0,2,Debit Card,0.15
+ORD-1132,2026-06-23 18:40:08,CUST-121,España,Soporte para Laptop,Accesorios,28.0,1,Crypto,0.05
+ORD-1133,2026-02-15 11:53:36,CUST-118,,Cable USB-C 2m,Accesorios,12.5,5,Debit Card,0.0
+ORD-1134,2026-03-15 02:41:15,CUST-110,españa,Mouse Inalámbrico,Periféricos,32.0,1,Debit Card,0.1
+ORD-1135,10/01/2026 03:20,CUST-102,ARGENTINA,Webcam HD 1080p,Video,65.0,3,Crypto,0.2
+ORD-1136,2026-05-19 22:33:12,CUST-125,Colombia,Mouse Inalámbrico,Periféricos,32.0,4,Debit Card,0.1
+ORD-1137,2026-03-09 20:30:26,CUST-113,Chile,Laptop Pro 15,Electrónica,1250.0,2,Debit Card,0.1
+ORD-1138,2026-06-15 11:27:50,CUST-102,méxico,Soporte para Laptop,Accesorios,28.0,6,,0.15
+ORD-1139,2026-02-14 03:58:29,CUST-138,españa,"Monitor 4K 27""",Electrónica,450.0,1,PayPal,0.05
+ORD-1140,2026-05-15 18:18:15,CUST-102,México,Auriculares Noise-Cancelling,Audio,199.99,5,Debit Card,0.1
+ORD-1141,2026-05-27 01:57:18,CUST-131,argentina,Silla Ergonómica,Mobiliario,320.0,3,Mercado Pago,0.2
+ORD-1142,2026-02-04 17:49:57,CUST-121,ARGENTINA,Soporte para Laptop,Accesorios,28.0,1,Crypto,0.2
+ORD-1143,2026-01-05 02:27:01,CUST-127,México,Webcam HD 1080p,Video,65.0,4,PayPal,0.1
+ORD-1144,2026-04-20 19:47:45,CUST-123,españa,Teclado Mecánico RGB,Periféricos,85.5,5,,0.2
+ORD-1145,2026-03-18 21:18:13,CUST-108,,Cable USB-C 2m,Accesorios,12.5,2,PayPal,0.1
+ORD-1146,2026-06-09 02:48:45,CUST-117,México,Laptop Pro 15,Electrónica,1250.0,1,Credit Card,0.15
+ORD-1147,2026-02-26 07:38:37,CUST-117,españa,Soporte para Laptop,Accesorios,28.0,4,Crypto,0.15
+ORD-1148,2026-05-01 23:56:35,CUST-123, Argentina ,Mouse Inalámbrico,Periféricos,32.0,6,,0.1
+ORD-1149,2026-05-28 01:36:55,CUST-112,Chile,Laptop Pro 15,Electrónica,1250.0,5,Debit Card,0.15
+ORD-1150,16/03/2026 19:27,CUST-127,españa,,,,,Mercado Pago,0.1
+ORD-1151,2026-03-02 12:11:22,CUST-122,méxico,Laptop Pro 15,Electrónica,1250.0,4,,0.05
+ORD-1152,2026-02-21 07:22:59,CUST-140,ARGENTINA,Cable USB-C 2m,Accesorios,12.5,5,Crypto,0.0
+ORD-1153,2026-05-17 16:19:20,CUST-111,españa,Cable USB-C 2m,Accesorios,12.5,2,Mercado Pago,0.0
+ORD-1154,2026-03-07 06:51:31,CUST-108,,Cable USB-C 2m,Accesorios,12.5,4,,0.1
+ORD-1155,2026-01-17 13:17:39,CUST-108,Chile,Laptop Pro 15,Electrónica,1250.0,5,Mercado Pago,0.2
+ORD-1156,2026-01-19 10:35:52,CUST-105,méxico,Soporte para Laptop,Accesorios,28.0,1,Debit Card,0.1
+ORD-1157,2026-04-04 05:31:47,CUST-134,argentina,Silla Ergonómica,Mobiliario,320.0,6,PayPal,0.2
+ORD-1158,2026-04-30 03:09:47,CUST-109,,"Monitor 4K 27""",Electrónica,450.0,1,Credit Card,0.2
+ORD-1159,2026-03-21 05:36:30,CUST-124,ARGENTINA,Soporte para Laptop,Accesorios,28.0,6,PayPal,0.05
+ORD-1160,2026-04-05 22:30:39,CUST-122,argentina,Silla Ergonómica,Mobiliario,320.0,-1,PayPal,0.05
+ORD-1161,2026-01-22 07:44:10,CUST-136,ARGENTINA,Soporte para Laptop,Accesorios,28.0,3,Crypto,0.05
+ORD-1162,2026-01-17 16:08:25,CUST-135,méxico,Silla Ergonómica,Mobiliario,320.0,1,Credit Card,0.2
+ORD-1163,2026-02-05 22:31:47,CUST-120,argentina,Auriculares Noise-Cancelling,Audio,199.99,5,Crypto,0.15
+ORD-1164,2026-02-13 00:38:40,CUST-107,españa,Mouse Inalámbrico,Periféricos,32.0,5,Crypto,0.0
+ORD-1165,26/03/2026 12:44,CUST-129,Colombia,Parlante Bluetooth,Audio,75.0,4,Mercado Pago,0.1
+ORD-1166,2026-01-14 07:33:41,CUST-140,ARGENTINA,Auriculares Noise-Cancelling,Audio,199.99,2,,0.1
+ORD-1167,2026-05-27 01:10:57,CUST-115,argentina,Teclado Mecánico RGB,Periféricos,85.5,6,Mercado Pago,0.15
+ORD-1168,2026-01-23 01:37:35,CUST-116,ARGENTINA,Silla Ergonómica,Mobiliario,320.0,6,,0.15
+ORD-1169,2026-01-15 05:50:51,CUST-131, Argentina ,Mouse Inalámbrico,Periféricos,32.0,4,PayPal,0.15
+ORD-1170,2026-02-09 04:13:07,CUST-109,,Webcam HD 1080p,Video,65.0,6,Crypto,0.0
+ORD-1171,2026-05-28 08:43:37,CUST-108,méxico,Auriculares Noise-Cancelling,Audio,199.99,6,PayPal,0.15
+ORD-1172,2026-01-29 00:04:25,CUST-118,méxico,Laptop Pro 15,Electrónica,1250.0,1,PayPal,0.2
+ORD-1173,2026-03-15 10:38:24,CUST-107,méxico,Webcam HD 1080p,Video,65.0,4,Crypto,0.0
+ORD-1174,2026-01-31 23:32:14,CUST-125,México,Soporte para Laptop,Accesorios,28.0,4,Mercado Pago,0.0
+ORD-1175,2026-01-18 21:43:30,CUST-123,Chile,,,,1,,0.0
+ORD-1176,2026-03-13 14:39:10,CUST-135,españa,Teclado Mecánico RGB,Periféricos,85.5,1,Mercado Pago,0.2
+ORD-1177,2026-05-15 22:17:43,CUST-120,méxico,Parlante Bluetooth,Audio,75.0,5,Debit Card,0.0
+ORD-1178,2026-04-24 16:41:35,CUST-136,,Silla Ergonómica,Mobiliario,320.0,4,Mercado Pago,0.1
+ORD-1179,2026-04-14 16:55:31,CUST-127,Chile,Webcam HD 1080p,Video,65.0,1,Credit Card,0.0
+ORD-1180,06/05/2026 03:15,CUST-106,,"Monitor 4K 27""",Electrónica,450.0,,Credit Card,0.1
+ORD-1181,2026-05-31 00:59:43,CUST-129,Colombia,Cable USB-C 2m,Accesorios,12.5,6,Debit Card,0.1
+ORD-1182,2026-05-11 22:56:19,CUST-132,Chile,Teclado Mecánico RGB,Periféricos,85.5,3,Debit Card,0.15
+ORD-1183,2026-06-10 05:35:04,CUST-103,España,Cable USB-C 2m,Accesorios,12.5,2,Debit Card,0.05
+ORD-1184,2026-05-29 03:51:58,CUST-105,méxico,Soporte para Laptop,Accesorios,28.0,1,Debit Card,0.1
+ORD-1185,2026-01-21 00:39:05,CUST-108,méxico,Cable USB-C 2m,Accesorios,12.5,2,Credit Card,0.2
+ORD-1186,2026-02-07 01:54:36,CUST-104,ARGENTINA,Teclado Mecánico RGB,Periféricos,85.5,6,PayPal,0.0
+ORD-1187,2026-03-01 08:08:45,CUST-114,españa,Laptop Pro 15,Electrónica,1250.0,1,,0.0
+ORD-1188,2026-04-10 02:07:04,CUST-100,méxico,Soporte para Laptop,Accesorios,28.0,4,PayPal,0.0
+ORD-1189,2026-03-02 16:18:21,CUST-130,Colombia,Soporte para Laptop,Accesorios,28.0,3,Mercado Pago,0.15
+ORD-1190,2026-05-09 10:45:30,CUST-123, Argentina ,Parlante Bluetooth,Audio,75.0,5,PayPal,0.05
+ORD-1191,2026-06-30 07:20:19,CUST-121,España,Mouse Inalámbrico,Periféricos,32.0,1,Mercado Pago,0.15
+ORD-1192,2026-06-03 00:31:51,CUST-100,España,"Monitor 4K 27""",Electrónica,450.0,5,Mercado Pago,0.15
+ORD-1193,2026-04-20 15:01:13,CUST-103,argentina,Webcam HD 1080p,Video,65.0,6,Credit Card,0.05
+ORD-1194,2026-05-05 03:35:30,CUST-140,méxico,Laptop Pro 15,Electrónica,1250.0,1,Mercado Pago,0.1
+ORD-1195,08/02/2026 00:49,CUST-134,españa,Laptop Pro 15,Electrónica,1250.0,2,PayPal,0.1
+ORD-1196,2026-02-01 13:59:52,CUST-130,ARGENTINA,Teclado Mecánico RGB,Periféricos,85.5,4,Crypto,0.15
+ORD-1197,2026-01-14 21:36:21,CUST-135,españa,Silla Ergonómica,Mobiliario,320.0,6,Credit Card,0.05
+ORD-1198,2026-04-09 12:44:25,CUST-127,méxico,Soporte para Laptop,Accesorios,28.0,4,Debit Card,0.15
+ORD-1199,2026-03-24 17:45:20,CUST-135,argentina,Laptop Pro 15,Electrónica,1250.0,2,Debit Card,0.2
+ORD-1200,2026-03-19 16:25:33,CUST-105,Colombia,,,,-1,Debit Card,0.0
