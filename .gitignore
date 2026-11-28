@@ -14,3 +14,4 @@ __pycache__/
 # Datos (en producción no se suben datos crudos pesados a git)
 data/processed/*.parquet
 data/processed/*.csv
+data/processed/*.json
