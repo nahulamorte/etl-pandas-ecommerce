@@ -40,12 +40,34 @@ def get_sales_by_category(df: pd.DataFrame) -> pd.DataFrame:
 
 # 3. Función para países (devuelve un DataFrame con el top N)
 def get_top_countries(df: pd.DataFrame, n: int = 5) -> pd.DataFrame:
-    ...
+    df_top_countries = (df.groupby('customer_country').
+    agg(
+        facturacion_total = ('total_amount', 'sum'),
+        cant_ordenes = ('order_id', 'count')
+    )
+    .round(2)
+    .sort_values(by="facturacion_total", ascending=False)
+    .head(n)
+    .reset_index()
+    )
+    return df_top_countries
 
 
 # 4. Función para evolución mensual (devuelve un DataFrame)
-def get_monthly_trends(df: pd.DataFrame) -> pd.DataFrame:
-    ...
+def get_monthly_trends(df: pd.DataFrame, n: int = 12) -> pd.DataFrame:
+    df_monthly = (df.groupby('order_month').agg(
+        facturacion_total = ('total_amount', 'sum'),
+        facturacion_promedio = ('total_amount', 'mean'),
+        cant_ordenes = ('order_id', 'count')
+    )
+    .round(2)
+    .sort_values(by="facturacion_total", ascending=False)
+    .head(n)
+    .reset_index()
+    )
+
+
+    return df_monthly
 
 
 # 5. La función principal que orquesta todo y devuelve el diccionario consolidado:
